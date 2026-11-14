@@ -71,4 +71,4 @@ def get_department_performance(employees, department):
     return total_performance / len(department_employees)
 # ============================================= Com Refatoração =====================================================
 
-# Explicação = 
+# Explicação = Por ser grande acabei nao me atentando mas ai é questão de funções skkskssksk, essas funções tudo usam como base empolyee, entao nesse caso era colocar essas funções para a clase Employee, ai ficaria mais organizado e facil de entender, e tambem facil de manter, pois se eu quiser mudar algo relacionado a employee, eu sei que todas as funções relacionadas a ele estao dentro da classe Employee. Mas get_department_performance nao esta incluindo
