@@ -1,0 +1,1 @@
+{"version":3,"file":"Bird.js","sourceRoot":"","sources":["../src/Bird.ts"],"names":[],"mappings":";;;AAAA,qCAAkC;AAIlC,UAAkB,SAAQ,eAAM;IAC5B,YAAa,IAAa,EAAE,KAAc;QACtC,KAAK,CAAC,IAAI,EAAC,KAAK,CAAC,CAAC;IACtB,CAAC;IAEM,IAAI;QACP,OAAO,CAAC,GAAG,CAAC,gBAAgB,CAAC,CAAC;IAClC,CAAC;CACJ"}

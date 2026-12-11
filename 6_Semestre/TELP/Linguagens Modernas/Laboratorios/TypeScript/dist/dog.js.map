@@ -1,0 +1,1 @@
+{"version":3,"file":"dog.js","sourceRoot":"","sources":["../src/dog.ts"],"names":[],"mappings":";;;AAAA,qCAAkC;AAGlC,SAAiB,SAAQ,eAAM;IAC3B,YAAY,IAAa,EAAE,KAAc;QACrC,KAAK,CAAC,IAAI,EAAE,KAAK,CAAC,CAAC;IACvB,CAAC;IAEM,IAAI;QACP,OAAO,CAAC,GAAG,CAAC,gBAAgB,CAAC,CAAC;IAClC,CAAC;CACJ"}
